@@ -72,6 +72,150 @@ I came into AI through **evaluation**, not hype. Four years of building and test
 | **[playwright-test-automation-framework](https://github.com/MMC1410001/playwright-test-automation-framework)** | **1,678 tests** covering API contract & security, browser E2E, accessibility, performance and SEO | `Playwright` `JavaScript` |
 | **[k6-performance-testing-framework](https://github.com/MMC1410001/k6-performance-testing-framework)** | Load, stress, soak and spike suites across nine application domains | `Grafana k6` `JavaScript` |
 
+<!-- client-work:start -->
+### 🏢 Client work (sanitised)
+
+Public copies of client projects I worked on at Atrina. Client, product and people names, hosts, keys and all data are replaced with made-up values, and each repo starts with fresh history.
+
+| Project | What it does | Stack |
+| :--- | :--- | :--- |
+| **[dealer-loyalty-backend](https://github.com/MMC1410001/dealer-loyalty-backend)** | Large backend for a dealer loyalty product assistant, with OTP login, knowledge base, analytics, security layers and over 60 tests. | `Python` `FastAPI` `LLM` `pytest` |
+| **[dealer-data-apis](https://github.com/MMC1410001/dealer-data-apis)** | Dealer sales analytics service with charts, product search and cart recommendations, backed by a DuckDB data service, tests and deploy docs. | `FastAPI` `DuckDB` `Redis` `Playwright` |
+| **[dealer-support-chatbot](https://github.com/MMC1410001/dealer-support-chatbot)** | Agentic RAG chatbot answering paint product questions from documents, with sessions, feedback, a REST API and a web frontend. | `LangGraph` `Qdrant` `FastAPI` `Next.js` |
+| **[enterprise-chat-assistant-prototype](https://github.com/MMC1410001/enterprise-chat-assistant-prototype)** | Large chat platform prototype with spaces, agents, search, admin area, shared chats and several LLM providers. | `Next.js` `Prisma` `MongoDB` `OpenAI` |
+| **[voice-ai-platform-core](https://github.com/MMC1410001/voice-ai-platform-core)** | Core engine of a voice AI platform that runs configurable agents with RAG, MongoDB call logs and Gemini, with domain prompts. | `Python` `LiveKit` `Qdrant` `MongoDB` |
+| **[scheme-letter-backend](https://github.com/MMC1410001/scheme-letter-backend)** | NestJS backend to create, edit and send monthly promotional scheme letters across 29 regions, with Swagger docs and tests. | `NestJS` `PostgreSQL` `Knex` `Jest` |
+| **[knowledge-assistant-ai](https://github.com/MMC1410001/knowledge-assistant-ai)** | AI chat for financial advisers: pick a customer, run a library prompt and see the reasoning steps and answer. | `FastAPI` `React` `Claude` `Docker` |
+| **[dealer-analytics-toolkit](https://github.com/MMC1410001/dealer-analytics-toolkit)** | API that reads dealer documents with OCR and matching, including GST and cheque extraction, with fuzzy name matching and AI checks. | `FastAPI` `Tesseract` `EasyOCR` `Gemini` |
+| **[fintech-data-engineering](https://github.com/MMC1410001/fintech-data-engineering)** | Collection of data pipelines for a finance company, including Airflow DAGs, customer database ETL, live feeds and marketing data loads. | `Airflow` `Python` `BigQuery` `SQL` |
+| **[outbound-caller-exotel](https://github.com/MMC1410001/outbound-caller-exotel)** | Outbound calling agent for a finance company with call routes, batches and recording storage over a cloud telephony provider. | `Python` `LiveKit` `Deepgram` `MongoDB` |
+
+<details>
+<summary><b>All 101 other sanitised repos</b>, by type</summary>
+
+
+**AI agents and voice**
+
+- [fintech-api-backend](https://github.com/MMC1410001/fintech-api-backend): Voice agent backend for a finance app that explains services, checks eligibility and books consultations with a calendar tool.
+- [outbound-caller-twilio-v2](https://github.com/MMC1410001/outbound-caller-twilio-v2): Second version of the outbound caller that wins back users who dropped off an assessment, books consultations and stores calls.
+- [outbound-caller-vobiz](https://github.com/MMC1410001/outbound-caller-vobiz): Production ready outbound calling agent with single and batch call APIs, call transfer and transcripts saved to MongoDB.
+- [pharma-voice-agent](https://github.com/MMC1410001/pharma-voice-agent): Pharma voice agent with per user configuration, Arabic and voice rules, session end handling and saved transcripts.
+- [whatsapp-hr-assistant](https://github.com/MMC1410001/whatsapp-hr-assistant): WhatsApp bot where employees log late arrival, early leave or absence in a form, saved to Sheets with emails and reports.
+- [whatsapp-pharma-assistant](https://github.com/MMC1410001/whatsapp-pharma-assistant): WhatsApp bot that collects field insights from pharma reps through forms and audio notes, transcribed and summarised by AI.
+- [call-center-analytics](https://github.com/MMC1410001/call-center-analytics): Service that transcribes bank call centre recordings, writes minutes of meeting with an LLM and shows a signals dashboard.
+- [ecommerce-voice-agent](https://github.com/MMC1410001/ecommerce-voice-agent): Voice agent for an online store that helps callers with orders, products and complaints through a phone or web call.
+- [inbound-ivr-voice-agent](https://github.com/MMC1410001/inbound-ivr-voice-agent): Inbound phone voice agent for an ecommerce platform that tracks orders and takes feedback and grievances.
+- [ivr-voice-agent](https://github.com/MMC1410001/ivr-voice-agent): Voice agent for a tyre seller that helps callers pick tyres, get care tips and schedule fitting, in several languages.
+- [mobility-agent-service](https://github.com/MMC1410001/mobility-agent-service): General voice assistant service with guardrails, a configurable prompt and Google speech, used as a base for mobility use cases.
+- [outbound-caller-twilio](https://github.com/MMC1410001/outbound-caller-twilio): Voice agent that places outbound phone calls through a SIP trunk, with batch calling and a config API.
+- [tax-filing-assistant-bot](https://github.com/MMC1410001/tax-filing-assistant-bot): Multi agent assistant that reads tax forms and answers income tax filing questions with web search.
+- [telecom-ivr-voice-agent](https://github.com/MMC1410001/telecom-ivr-voice-agent): IVR style voice agent for a telecom company, with prompts and guardrails loaded from files.
+- [voice-agent-arabic-region](https://github.com/MMC1410001/voice-agent-arabic-region): Voice agent that speaks Arabic and English and explains a voice AI product to business visitors.
+- [voice-agent-backend-tyres](https://github.com/MMC1410001/voice-agent-backend-tyres): Voice agent for a premium transport service that answers booking questions, with a script to load data.
+- [voice-ai-qa-agent](https://github.com/MMC1410001/voice-ai-qa-agent): Voice agent that answers help questions by searching a vector store, with Flask server and data tools.
+- [web-voice-agent-fastrtc](https://github.com/MMC1410001/web-voice-agent-fastrtc): Browser voice agent using realtime web audio and Gemini voices, with a later migration to a pipeline framework.
+- [pharma-sales-assistant](https://github.com/MMC1410001/pharma-sales-assistant): Voice assistant for pharma sales teams that speaks in plain sentences and answers product questions on a call.
+- [qa-voice-agent-backend](https://github.com/MMC1410001/qa-voice-agent-backend): Voice agent that holds a quality review conversation by phone and answers in plain spoken sentences.
+- [telecom-voice-agent](https://github.com/MMC1410001/telecom-voice-agent): Voice agent for telecom customer calls with a configurable assistant and speech pipeline.
+- [twilio-voice-agent](https://github.com/MMC1410001/twilio-voice-agent): Voice agent that answers phone calls arriving through a Twilio number, with prompt and guardrail files.
+- [tyre-dealer-backend](https://github.com/MMC1410001/tyre-dealer-backend): Small voice agent backend for tyre dealers that answers tyre and maintenance questions and books fitting.
+- [voice-agent-backend-auto](https://github.com/MMC1410001/voice-agent-backend-auto): Voice sales and service agent for a car distributor that helps callers explore and buy vehicles.
+- [voice-agent-backend-cafe](https://github.com/MMC1410001/voice-agent-backend-cafe): Voice agent for an online coffee and tea store that helps with product choice, orders and tracking.
+- [voice-agent-backend-courier](https://github.com/MMC1410001/voice-agent-backend-courier): Voice agent for an online watch and jewellery retailer that handles shopping help and delivery questions.
+- [voice-agent-backend-logistics](https://github.com/MMC1410001/voice-agent-backend-logistics): Voice agent for a shipping company that tracks shipments, manages deliveries and handles returns.
+- [voice-agent-backend-retail-a](https://github.com/MMC1410001/voice-agent-backend-retail-a): Voice only customer support and styling agent for a luxury fashion retailer.
+- [voice-agent-backend-trading](https://github.com/MMC1410001/voice-agent-backend-trading): Voice sales agent for a car dealer that guides callers through models and purchase steps.
+- [voice-ai-common-lib](https://github.com/MMC1410001/voice-ai-common-lib): Common base voice agent with shared prompt, speech and Google settings used to start new voice products.
+
+**Backends and APIs**
+
+- [voice-ai-generic-backend](https://github.com/MMC1410001/voice-ai-generic-backend): Backend for a voice AI platform with agent management, call data, configuration sets and Gemini call summaries.
+- [project-panel-backend](https://github.com/MMC1410001/project-panel-backend): Admin API to manage voice agents, user assignments, roles, email whitelist and login attempts, with Firebase sign in and health monitoring.
+- [bank-kpi-dashboard-backend](https://github.com/MMC1410001/bank-kpi-dashboard-backend): Read only API that shows each bank employee their latest incentive KPIs, with token login and a SELECT only database view.
+- [document-verification-api](https://github.com/MMC1410001/document-verification-api): API that checks business documents sent through WhatsApp, extracts fields with AI and verifies them against reference data.
+- [document-verification-service](https://github.com/MMC1410001/document-verification-service): Service that takes uploaded business certificates, reads them with Gemini and verifies them against stored registry records.
+- [qa-voice-agent-endpoints](https://github.com/MMC1410001/qa-voice-agent-endpoints): API that transcribes sales meetings, receives transcript webhooks and stores summaries, feedback and meeting details.
+- [sales-pitch-automation](https://github.com/MMC1410001/sales-pitch-automation): Cloud Run ingest API where partners get a JWT and upload sales visit data to cloud storage, with Postman and QA docs.
+- [contact-center-voice-ai-backend](https://github.com/MMC1410001/contact-center-voice-ai-backend): REST backend that stores contact centre voice AI data in MongoDB, with controllers, models and Docker setup.
+- [erp-ecommerce-connector](https://github.com/MMC1410001/erp-ecommerce-connector): Service that looks up customers and orders in an ERP and files customer complaints for a voice or chat agent.
+- [erpnext-integration-service](https://github.com/MMC1410001/erpnext-integration-service): Endpoint that creates ERP sales leads from conversation text, using an LLM to pull out the details.
+- [meeting-minutes-generator](https://github.com/MMC1410001/meeting-minutes-generator): API that lists voice agent session summaries and minutes of meetings from several MongoDB databases.
+- [pharma-rep-assessment-api](https://github.com/MMC1410001/pharma-rep-assessment-api): Single endpoint that generates an AI assessment report for a pharma sales rep from their answers.
+- [whatsapp-webhook-service](https://github.com/MMC1410001/whatsapp-webhook-service): Webhook service that receives WhatsApp messages and serves interactive form flows.
+- [erp-customisations](https://github.com/MMC1410001/erp-customisations): Small service that sends emails through an email provider for custom ERP workflows.
+- [sales-agent-sdk-python](https://github.com/MMC1410001/sales-agent-sdk-python): Demo API with key based access that forwards sales agent requests to an ERP.
+
+**Data and ML**
+
+- [bank-kpi-data-ingestion](https://github.com/MMC1410001/bank-kpi-data-ingestion): Daily batch job that loads a bank incentive Excel file into SQL Server, scheduled by SQL Server Agent.
+- [face-attendance-system](https://github.com/MMC1410001/face-attendance-system): Face recognition attendance service where employees are registered and later recognised from photos using a vector store.
+- [medical-report-scanner](https://github.com/MMC1410001/medical-report-scanner): Service that reads medical report images and PDFs with OCR and Gemini and returns clean extracted text.
+- [retail-shelf-detection](https://github.com/MMC1410001/retail-shelf-detection): Service that checks if a shelf photo is usable by testing blur, brightness and resolution, with a trained detection model.
+- [route-planner-engine](https://github.com/MMC1410001/route-planner-engine): Streamlit route optimiser for delivery fleets with map output, an architecture diagram and earlier experiments.
+- [image-classification-models](https://github.com/MMC1410001/image-classification-models): API that takes a base64 photo and tells whether it shows a shop, using a trained MobileNet model.
+- [route-optimization-notebooks](https://github.com/MMC1410001/route-optimization-notebooks): Notebooks that solve vehicle routing with capacity, time window and pickup and delivery limits using map distances.
+- [python-sandbox](https://github.com/MMC1410001/python-sandbox): Airflow job that copies tables from Postgres into BigQuery.
+- [sales-streamlit-dashboard](https://github.com/MMC1410001/sales-streamlit-dashboard): Small Streamlit dashboard that pulls sales events from BigQuery for retention analysis.
+
+**Frontends and apps**
+
+- [js-learning-sandbox](https://github.com/MMC1410001/js-learning-sandbox): Healthcare platform for India with AI symptom checking, hospital finder, urgent help chatbot and appointment booking.
+- [operations-command-center-ui](https://github.com/MMC1410001/operations-command-center-ui): Operations dashboard with many pages for monitoring teams and tasks, backed by Supabase migrations.
+- [pharma-ai-platform](https://github.com/MMC1410001/pharma-ai-platform): Marketing and product site for a pharma voice AI platform with a conversational demo, blog, email templates and a database.
+- [pharma-ai-web-app](https://github.com/MMC1410001/pharma-ai-web-app): Web app where pharma sales teams chat with AI, review audio logs and read market signals.
+- [project-panel-frontend](https://github.com/MMC1410001/project-panel-frontend): Admin panel to manage agents, users and roles with KPI cards and charts.
+- [route-planner-ui](https://github.com/MMC1410001/route-planner-ui): Web interface for planning delivery routes with maps, stops and a state store.
+- [scheme-letter-frontend](https://github.com/MMC1410001/scheme-letter-frontend): Block based editor for building and distributing regional promotional scheme letters.
+- [scheme-letter-studio-web](https://github.com/MMC1410001/scheme-letter-studio-web): Full web studio for designing scheme letters with routed pages, many components and edge deployment config.
+- [voice-ai-marketing-site](https://github.com/MMC1410001/voice-ai-marketing-site): Bilingual English and Arabic marketing site for a voice AI product, with solutions, resources, contact form and API routes.
+- [voice-ai-platform-dashboard](https://github.com/MMC1410001/voice-ai-platform-dashboard): Dashboard for managing voice AI agents, call logs, analytics and settings with typed services and state.
+- [voice-ai-platform-snapshot](https://github.com/MMC1410001/voice-ai-platform-snapshot): Task planner app with login, calendar timeline, weekly planner and gamified progress, with its own server.
+- [contact-center-voice-ai-v2](https://github.com/MMC1410001/contact-center-voice-ai-v2): Second version of the contact centre voice AI web app with a state store, contexts and richer analytics screens.
+- [dealer-loyalty-frontend](https://github.com/MMC1410001/dealer-loyalty-frontend): Chat style web app for dealers of a paint company with OTP sign in and product questions.
+- [fintech-web-widget](https://github.com/MMC1410001/fintech-web-widget): Embeddable web widget that lets visitors of a finance site talk to a voice assistant.
+- [japan-market-web-app](https://github.com/MMC1410001/japan-market-web-app): Full stack web app for managing medical health records, with registration, PDF storage and a Postgres database.
+- [market-voice-insights](https://github.com/MMC1410001/market-voice-insights): Web dashboard that shows insights from market research voice recordings, with charts and searchable themes.
+- [medical-report-scanner-ui](https://github.com/MMC1410001/medical-report-scanner-ui): Web interface to upload medical reports and see the extracted text and fields.
+- [outbound-voice-caller](https://github.com/MMC1410001/outbound-voice-caller): Web console to set up and launch outbound AI voice calls and review the results.
+- [scheme-automation-system](https://github.com/MMC1410001/scheme-automation-system): Web app to create and approve promotional schemes for a paint company, with a Supabase database.
+- [scheme-letter-generator](https://github.com/MMC1410001/scheme-letter-generator): Earlier version of the scheme letter editor for composing promotional letters from reusable blocks.
+- [scheme-ui-prototypes](https://github.com/MMC1410001/scheme-ui-prototypes): Interface prototypes for the scheme management product, built as a routed React app.
+- [speech-transcription-whisper](https://github.com/MMC1410001/speech-transcription-whisper): Web app to record or upload audio and get a speech to text transcript.
+- [bank-kpi-dashboard-frontend](https://github.com/MMC1410001/bank-kpi-dashboard-frontend): Screen where a bank employee sees their own latest incentive KPIs, with typed API client and Docker and nginx packaging.
+- [cafe-ordering-flutter-app](https://github.com/MMC1410001/cafe-ordering-flutter-app): Cross platform mobile voice assistant app for a coffee store, built on a realtime voice agent framework.
+- [contact-center-voice-ai](https://github.com/MMC1410001/contact-center-voice-ai): Web dashboard for a contact centre voice AI product with call views and configuration screens.
+- [fintech-flutter-app-poc](https://github.com/MMC1410001/fintech-flutter-app-poc): Proof of concept mobile app that lets finance customers talk to a voice assistant, for iOS, Android and web.
+- [hr-feedback-portal](https://github.com/MMC1410001/hr-feedback-portal): Web portal where employees of a healthcare company give feedback to HR, with a login and admin views.
+- [tyre-dealer-flutter-app](https://github.com/MMC1410001/tyre-dealer-flutter-app): Mobile voice assistant app for tyre dealers on iOS, Android and web.
+- [document-verification-ui](https://github.com/MMC1410001/document-verification-ui): Streamlit proof of concept to upload a VAT certificate and see AI extracted fields checked against reference data.
+- [document-verification-web](https://github.com/MMC1410001/document-verification-web): Small Streamlit page to upload documents to a verification backend and view the result.
+- [voice-ai-nextjs-app](https://github.com/MMC1410001/voice-ai-nextjs-app): Base web layer with simple APIs for a voice AI engine, with Docker and production settings.
+
+**LLM apps and RAG**
+
+- [dealer-insights-streamlit](https://github.com/MMC1410001/dealer-insights-streamlit): Streamlit app that creates action nudges for dealers from rules and an optional LLM, and tracks how each nudge performs.
+- [pharma-lab-automation](https://github.com/MMC1410001/pharma-lab-automation): Multi step LangGraph system that turns pharma meeting transcripts into summaries, action items and minutes.
+- [will-drafting-ai](https://github.com/MMC1410001/will-drafting-ai): AI estate planning site where users draft a will with a caring AI guide, with email checks, lead tracking and consultations.
+- [llm-chat-web-ui](https://github.com/MMC1410001/llm-chat-web-ui): Self hosted chat interface for local and cloud language models, with knowledge bases, tools, channels and Kubernetes charts.
+- [pharma-knowledge-chat](https://github.com/MMC1410001/pharma-knowledge-chat): Chat API that answers pharma product questions from documents stored in a vector database, with history in MongoDB.
+- [prfaq-generator-draft](https://github.com/MMC1410001/prfaq-generator-draft): Streamlit tool where a team of AI agents drafts a press release and FAQ from an idea using a vector store.
+- [audit-assistant-ai](https://github.com/MMC1410001/audit-assistant-ai): Streamlit app where a pharma audit team answers a question set and gets an AI written assessment report as PDF.
+- [data-science-ai-experiments](https://github.com/MMC1410001/data-science-ai-experiments): Notebooks trying multi agent retrieval augmented generation with several LLM providers and a local vector store.
+- [document-insight-extractor](https://github.com/MMC1410001/document-insight-extractor): Streamlit and API tool that reads uploaded PDFs, stores chunks in a vector database and answers questions about them.
+- [pharma-brand-analysis](https://github.com/MMC1410001/pharma-brand-analysis): Streamlit tool that records a sales rep's audio about a brand, transcribes it and scores doctor concerns and competition.
+- [pharma-rep-assessment](https://github.com/MMC1410001/pharma-rep-assessment): Streamlit app where a pharma sales rep answers field questions and gets an AI written assessment.
+- [qa-voice-agent-poc](https://github.com/MMC1410001/qa-voice-agent-poc): Streamlit proof of concept that reviews certificate of analysis sheets with Gemini and exports results to Excel.
+
+**Tools and automation**
+
+- [excel-report-automation](https://github.com/MMC1410001/excel-report-automation): Streamlit tool that merges daily SAP exports from cloud storage into monthly Excel reports, with versioning and a daily sync.
+- [claude-code-utilities](https://github.com/MMC1410001/claude-code-utilities): Personal toolkit for Claude Code with Markdown to Word conversion, PNG shrinking, Postman sync and document skills.
+- [ark-agent-toolkit](https://github.com/MMC1410001/ark-agent-toolkit): Small scripts that push stock updates to an ERP exchange API and scrape web pages with a headless browser.
+- [mongodb-replicaset-setup](https://github.com/MMC1410001/mongodb-replicaset-setup): Docker setup and init scripts that start a secured MongoDB replica set with a keyfile.
+
+</details>
+<!-- client-work:end -->
+
 ---
 
 ## 💼 Experience
